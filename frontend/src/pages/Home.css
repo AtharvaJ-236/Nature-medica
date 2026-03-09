@@ -1,0 +1,397 @@
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #1E3B04; /* same as homepage */
+}
+
+/* ================= MAIN PAGE ================= */
+.homepage {
+  font-family: Arial, sans-serif;
+  background-color: #1E3B04;
+  min-height: 100vh;
+  color: #F5F5DC;
+  padding-top: 80px;
+}
+
+/* ================= TOP BAR ================= */
+.top-bar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 80px;
+  background: #1E3B04;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 30px;
+  z-index: 1000;
+}
+
+.top-logo {
+  height: 55px;
+}
+
+.top-links {
+  display: flex;
+  gap: 25px;
+}
+
+.top-links span {
+  color: #ffffff;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.top-links span:hover {
+  color: #9acd32;
+}
+
+/* ================= MESSAGE SECTION ================= */
+.message-section {
+  text-align: center;
+}
+
+.message-section h1 {
+  font-size: 28px;
+  color: #ffffff;
+  animation: fade 1.5s ease-in-out;
+  padding: 30px;
+}
+
+@keyframes fade {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+/* ================= CONTENT SECTION ================= */
+.content-section {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  margin: 40px auto;
+  padding: 0 5%;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* SLIDESHOW */
+.slideshow {
+  flex: 1;
+  max-width: 50%;
+  height: 300px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.slideshow img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* INTRO BOX */
+.intro-box {
+  flex: 1;
+  max-width: 45%;
+  background: #e8e5e5;
+  color: #1E3B04;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.intro-box h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* ================= NAV BUTTONS ================= */
+.nav-section {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin: 80px 200px 100px;
+}
+
+.nav-section button {
+  background-color: #F5F5DC;
+  color: #1E3B04;
+  border: none;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 15px;
+  cursor: pointer;
+  width: 170px;
+  transition: 0.3s;
+}
+
+.nav-section button:hover {
+  background-color: #ffffff;
+}
+
+/* ================= PLANT OF THE DAY ================= */
+.plant-of-day {
+  margin: 80px auto;
+  padding: 40px;
+  width: 1000px;
+  background: #294d13;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+  color: #e8ffe0;
+}
+
+.plant-of-day h2 {
+  text-align: center;
+  color: #b6ff9e;
+  margin-bottom: 10px;
+}
+
+.plant-of-day h3 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 24px;
+  color: #F5F5DC;
+}
+
+/* Side by Side Layout */
+.pod-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+/* 3D Model Container */
+.model-box {
+  flex: 1;
+  min-width: 320px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #1e3b04;
+  border-radius: 18px;
+  padding: 20px;
+}
+
+.model-box model-viewer {
+  width: 100%;
+  max-width: 350px;
+  height: 350px;
+}
+
+/* Description Box */
+.pod-info {
+  flex: 1;
+  min-width: 320px;
+  background: #e8e5e5;
+  color: #1E3B04;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.pod-info p {
+  margin-bottom: 15px;
+  color: #1E3B04;
+  line-height: 1.6;
+}
+
+.pod-info strong {
+  color: #1e3b04;
+}
+
+.pod-info button {
+  margin-top: 20px;
+  padding: 10px 25px;
+  background: #7acb58;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  color: #1e3b04;
+  transition: 0.3s;
+}
+
+.pod-info button:hover {
+  background: #5fa944;
+}
+
+.scan-output-title{
+  color: #e3e3e1;
+}
+
+/* ================= FEATURED CATEGORIES ================= */
+.featured-section {
+  margin: 70px auto;
+  text-align: center;
+}
+
+.featured-section h2 {
+  margin-bottom: 20px;
+  color: #b6ff9e;
+}
+
+.category-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.category-cards div {
+  background: #7acb58;
+  color: #1e3b04;
+  padding: 12px 25px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.category-cards div:hover {
+  background: #5fa944;
+}
+
+/* ================= SCANNER ================= */
+.scanner-section {
+  margin: 70px auto;
+  padding: 30px;
+  max-width: 700px;
+  background: #294d13;
+  border-radius: 14px;
+  text-align: center;
+  color: #e8ffe0;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.scanner-section h2 {
+  color: #b6ff9e;
+  margin-bottom: 10px;
+}
+
+.preview-image {
+  width: 280px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin: 15px auto;
+  display: block;
+  border: 3px solid #7acb58;
+}
+
+.scan-btn {
+  margin-top: 20px;
+  padding: 10px 25px;
+  background: #7acb58;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  color: #1e3b04;
+  transition: 0.3s;
+}
+
+.scan-btn:hover {
+  background: #5fa944;
+}
+
+.scan-output {
+  margin-top: 25px;
+  padding: 20px;
+  background: #294d13;
+  border-radius: 12px;
+  text-align: left;
+}
+
+.scan-result.error {
+  color: #ffb3b3;
+}
+
+/* ================= LOGOUT POPUP ================= */
+.logout-popup {
+  position: fixed;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #ffffff;
+  color: #1E3B04;
+  padding: 12px 25px;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+  font-size: 14px;
+  z-index: 2000;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+  background: #162d03;
+  padding: 40px 25%;
+  margin-top: 80px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer h4 {
+  color: #9acd32;
+  margin-bottom: 10px;
+}
+
+.footer p {
+  font-size: 14px;
+  margin-bottom: 6px;
+  cursor: pointer;
+}
+
+.footer p:hover {
+  color: #9acd32;
+}
+
+.copyright {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .content-section {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .slideshow,
+  .intro-box {
+    max-width: 90%;
+  }
+
+  .nav-section {
+    margin: 60px 20px 80px;
+  }
+
+  .pod-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .model-box model-viewer {
+    height: 300px;
+  }
+
+  .pod-info {
+    width: 100%;
+  }
+}

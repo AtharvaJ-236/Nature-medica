@@ -1,0 +1,93 @@
+/* Page background */
+body {
+  background-color: #f0f1ef;
+  color: #1e3b1e;
+  margin: 0;
+  padding: 0;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.page-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  padding: 30px 15px;
+  justify-content: flex-start; 
+  min-height: 100vh; 
+}
+
+
+.logo-section {
+  margin-bottom: 10px;
+}
+
+.heading {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1e3b1e;
+  text-shadow: 2px 2px 4px #1E3B044D;
+  margin-bottom: 20px;
+}
+
+/* Main container */
+.illness-container {
+  width: 700px;
+  padding: 25px;
+  background: #fff8dc; 
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Title */
+.title {
+  text-align: center;
+  color: #2c5f2d;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+/* Dropdown */
+.dropdown-section {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.dropdown-section label {
+  font-weight: bold;
+  margin-right: 10px;
+  color: #333;
+}
+
+select {
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  cursor: pointer;
+  outline: none;
+}
+
+/* Info card inside container */
+.info-card {
+  margin-top: 20px;
+  padding: 20px;
+  background-color: rgba(30, 59, 4, 0.3);
+  border-radius: 12px;
+  border-left: 5px solid #2c5f2d;
+}
+
+.info-card h2 {
+  color: #2c5f2d;
+  margin-bottom: 15px;
+}
+
+.info-card h3 {
+  margin: 12px 0;
+  color: #444;
+}
+
+.info-card ul {
+  margin-left: 20px;
+  list-style-type: disc;
+  color: #333;
+}

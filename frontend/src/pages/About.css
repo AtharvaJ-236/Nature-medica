@@ -1,0 +1,109 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* PAGE BACKGROUND */
+body {
+  margin: 0;
+  font-family: "Times New Roman", Times, serif;
+  line-height: 1.6;
+  background: #1E3B04;        /* 🌿 Correct green background */
+  color: #f5f5dc;
+  text-align: center;
+  padding-bottom: 120px;      /* 🌿 Extra bottom space */
+}
+
+/* TITLE */
+h1 { 
+  font-size: 26px;
+  font-weight: 700;
+  color: #343e2b;
+  text-shadow: 2px 2px 4px #1E3B044D;
+  margin-bottom: 20px;
+  padding: 30px;
+}
+
+/* LOGO */
+.abt-logo {
+  width: 150px;
+  height: auto;
+  margin: 20px;
+}
+
+/* MAIN WHITE CONTAINER */
+section {
+  max-width: 950px;
+  margin: 2rem auto;
+  padding: 1.8rem;
+  background: #ffffffcc;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  margin-bottom: 80px;  
+}
+
+/* FEATURES GRID */
+.features-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.feature-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+  background: #f0f9f3;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+/* RESPONSIVE FOR FEATURES */
+@media (min-width: 700px) {
+  .features-grid { grid-template-columns: 1fr 1fr; }
+}
+
+/* CORE VALUES GRID */
+.values {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.value-box {
+  background: #f0f9f3;
+  padding: 1rem;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+/* CTA SECTION */
+.cta {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.cta button {
+  background: #3b6e47;
+  color: #fff;
+  padding: 0.7rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.cta button:hover { 
+  background: #2c5234; 
+}
+
+/* CONTACT SECTION FIX */
+@media (min-width: 800px) {
+  .contact-container { grid-template-columns: 2fr 1fr; }
+}

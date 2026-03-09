@@ -1,0 +1,160 @@
+body {
+  background-color: #f0f1ef;
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.page-wrapper {
+  text-align: center;
+}
+
+.main-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #2d4a22;
+  margin: 0px;
+}
+
+/* Center container */
+.main-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+.main-container:not(.result-mode) {
+  min-height: 75vh;
+}
+
+/* Card */
+.card {
+  background-color: #a6af8d;
+  padding: 30px;
+  border: 2px solid #2d4a22;
+  border-radius: 20px;
+  color: #2d4a22;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Question Card */
+.question-card {
+  width: 500px;
+}
+
+/* Result Card */
+.result-card {
+  width: 900px;
+  max-width: 95%;
+  text-align: left;
+}
+
+/* Centered Top Result */
+.result-top {
+  text-align: center;
+}
+
+.dominant {
+  font-size: 42px;
+  font-weight: bold;
+  margin: 0px;
+}
+
+/* Progress */
+.progress {
+  font-size: 14px;
+  margin-bottom: 15px;
+  color: #e6e6e6;
+}
+
+/* Options */
+.options {
+  margin: 20px 0;
+}
+
+.option-card {
+  display: block;
+  padding: 12px;
+  margin-bottom: 10px;
+  background: #f4fdf6;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  border: 2px solid transparent;
+}
+
+.option-card:hover {
+  background: #dcedc8;
+}
+
+.option-card.selected {
+  border: 2px solid #2e7d32;
+  background: #e8f5e9;
+}
+
+input[type="radio"] {
+  margin-right: 10px;
+}
+
+/* Buttons */
+.next-btn,
+.restart-btn {
+  padding: 12px 25px;
+  background: #2e7d32;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+  margin-top: 15px;
+}
+
+.next-btn:disabled {
+  background: gray;
+  cursor: not-allowed;
+}
+
+.next-btn:hover:not(:disabled),
+.restart-btn:hover {
+  background: #1b5e20;
+}
+
+/* Probabilities */
+.probabilities {
+  margin-bottom: 20px;
+}
+
+/* Section Styling */
+.result-card h3,
+.result-card h4,
+.result-card ul {
+  text-align: left;
+  margin: 15px;
+}
+
+.result-card p.overview{
+  text-align: left;
+  margin: 5px;
+  font-style: italic;
+}
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .question-card,
+  .result-card {
+    width: 95%;
+  }
+}

@@ -1,0 +1,312 @@
+/* ------------------------------------
+   RESET & BASE
+------------------------------------ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ------------------------------------
+   MAIN ADMIN CONTAINER (FULL SCREEN)
+------------------------------------ */
+.admin-container {
+  position: fixed;              
+  top: 0;
+  left: 0;
+  width: 100vw !important;      
+  height: 100vh !important;     
+  overflow-y: auto;             
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: #1E3B04 !important;  
+  color: #fff;
+  z-index: 999;                 
+}
+
+/* ------------------------------------
+   HEADING
+------------------------------------ */
+.admin-container h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #9fd39f;
+  text-align: center;
+}
+
+/* ------------------------------------
+   FORM CARD
+------------------------------------ */
+.admin-form {
+  background: #f2f2f2;
+  padding: 32px;
+  border-radius: 20px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 420px;
+}
+
+/* ------------------------------------
+   INPUT FIELDS
+------------------------------------ */
+.admin-form input {
+  width: 100%;
+  height: 48px;
+  padding: 0 14px;
+  border: 1px solid #2f5f2f;
+  border-radius: 12px;
+  font-size: 15px;
+  background: #ffffff;
+  outline: none;
+}
+
+/* ------------------------------------
+   BUTTON
+------------------------------------ */
+.admin-form button {
+  width: 100%;
+  height: 48px;
+  background: #2f5f2f;
+  color: #ffffff;
+  border: none;
+  border-radius: 14px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.admin-form button:hover {
+  background: #244a24;
+}
+
+/* ------------------------------------
+   ERROR MESSAGE
+------------------------------------ */
+.admin-form p {
+  color: red;
+  font-size: 13px;
+  text-align: left;
+  margin-top: 8px;
+}
+
+/* ------------------------------------
+   RESPONSIVE
+------------------------------------ */
+@media (max-width: 480px) {
+  .admin-form {
+    width: 90%;
+    padding: 28px 20px;
+  }
+
+  .admin-container h2 {
+    font-size: 26px;
+  }
+}
+
+/* Admin.css */
+
+/* HEADER */
+.admin-header {
+  position: relative;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* CENTER TITLE */
+.dashboard-title {
+  font-size: 32px;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* SMALL LOGOUT BUTTON (TOP RIGHT) */
+.logout-btn {
+  position: absolute;
+  right: 0;
+  top: 0;
+  background: #c53030;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 14px;
+  width: auto;
+}
+
+.logout-btn:hover {
+  background: #9b2c2c;
+}
+
+h2 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #343e2b;
+  text-shadow: 2px 2px 4px #1E3B044D;
+  margin-bottom: 20px;
+  padding: 10px;
+}
+
+h3 {
+  color: #276749;
+  margin-bottom: 10px;
+}
+
+input[type="text"] {
+  padding: 8px;
+  margin: 5px 5px 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 200px;
+}
+
+button {
+  padding: 8px 12px;
+  margin: 5px 5px 10px 0;
+  border: none;
+  background-color: #2f855a;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background-color: #276749;
+}
+
+div {
+  margin-bottom: 20px;
+}
+
+img {
+  border-radius: 6px;
+  margin-top: 5px;
+}
+
+p {
+  margin: 5px 0;
+}
+
+.dashboard-wrapper {
+  padding: 40px;
+  text-align: center;
+  color: white;
+}
+
+/* USER COUNT CENTERED BOX */
+.user-count-box {
+  margin: 30px auto;
+  padding: 30px;
+  width: 300px;
+  background: #ffffff10;
+  border: 3px solid #486648;
+  border-radius: 20px;
+  box-shadow: 0 0 20px #9fd39f88;
+}
+
+.user-count-box h1 {
+  font-size: 42px;
+  color: #1d2f1d;
+}
+
+/* ADD BUTTON */
+.add-btn-container {
+  margin-bottom: 30px;
+}
+
+input[type="text"] {
+  width: 350px;
+}
+
+.add-btn {
+  background: #9fd39f;
+  color: #1E3B04;
+  font-weight: bold;
+  padding: 12px 20px;
+  border-radius: 30px;
+}
+
+/* PLANT GRID */
+.plant-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.plant-card {
+  position: relative;
+  width: 200px;
+  background: #ffffff;
+  color: #000;
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+}
+
+.plant-img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.clickable-card {
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.clickable-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* MODAL */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #00000099;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.modal-card input {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: space-between;
+}
+
+.preview-img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.plant-card button {
+  width: auto;
+}
